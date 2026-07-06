@@ -6,7 +6,7 @@
 
 **ECCV 2026**
 
-[Paper (arXiv)](https://arxiv.org/abs/2606.24484) | [Model Code](https://github.com/YesianRohn/OpenOCR-WATERec) | [Models](https://huggingface.co/Yesianrohn/WATERec-Models) | [Dataset](https://huggingface.co/datasets/Yesianrohn/WATER-Data) | [Captions](https://huggingface.co/datasets/Yesianrohn/WATER-Z_Captions)
+[Paper (arXiv)](https://arxiv.org/abs/2606.24484) | [Demo](https://huggingface.co/spaces/Yesianrohn/waterec-wordart-recognition) | [Model Code](https://github.com/YesianRohn/OpenOCR-WATERec) | [Models](https://huggingface.co/Yesianrohn/WATERec-Models) | [Dataset](https://huggingface.co/datasets/Yesianrohn/WATER-Data) | [Captions](https://huggingface.co/datasets/Yesianrohn/WATER-Z_Captions)
 
 </div>
 
@@ -62,6 +62,7 @@ WATER/
 
 | Component | Link | Description |
 |-----------|------|-------------|
+| **WATERec Demo** | [HuggingFace](https://huggingface.co/spaces/Yesianrohn/waterec-wordart-recognition) | WordArt Recognition Demo |
 | **WATERec Code** | [OpenOCR-WATERec](https://github.com/YesianRohn/OpenOCR-WATERec) | Model training & inference (based on [OpenOCR](https://github.com/Topdu/OpenOCR)) |
 | **WATERec Models** | [HuggingFace](https://huggingface.co/Yesianrohn/WATERec-Models) | Model ckpt |
 | **WATER-Data** | [HuggingFace](https://huggingface.co/datasets/Yesianrohn/WATER-Data) | WATER-S, WATER-R, WordArt-Bench |
