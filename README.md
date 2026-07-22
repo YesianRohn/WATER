@@ -12,6 +12,8 @@
 
 ---
 
+[![Papers with Code: SOTA on WordArt](https://paperswithcode.co/api/v1/papers/2606.24484/leaderboard-badge.svg?eval=14726&live=1)](https://paperswithcode.co/benchmark/wordart?task=scene-text-recognition&eval=14726) [![Papers with Code: #2 on Union14M-Benchmark](https://paperswithcode.co/api/v1/papers/2606.24484/leaderboard-badge.svg?eval=14727&live=1)](https://paperswithcode.co/benchmark/union14m-benchmark?task=scene-text-recognition&eval=14727)
+
 > **TL;DR:** We advance WordArt-oriented scene TExt Recognition (WATER) from both data and model perspectives. We construct **WATER-S**, a 2M-scale synthetic artistic text dataset, and propose **WATERec**, a strong STR baseline supporting arbitrary-shaped inputs. Our approach achieves **90.40%** accuracy on WordArt-Bench, the first result exceeding 90%, surpassing both general-purpose and OCR-specialized VLMs by a large margin.
 
 <div align="center">
